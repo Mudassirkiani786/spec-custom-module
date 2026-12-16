@@ -4,7 +4,9 @@
     'category': 'Inventory',
     'summary': 'Custom Item Management Module',
     'depends': ['base', 'product'],
-    'data': [],
+    'data': [
+    'security/ir.model.access.csv',
+],
     'installable': True,
     'application': True,
 }
