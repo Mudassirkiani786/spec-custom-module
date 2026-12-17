@@ -6,6 +6,7 @@
     'depends': ['base', 'product'],
     'data': [
     'security/ir.model.access.csv',
+    'views/custom_item_views.xml',
 ],
     'installable': True,
     'application': True,
